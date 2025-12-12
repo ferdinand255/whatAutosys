@@ -1,0 +1,55 @@
+{
+  "name": "whatsapp-automation-test",
+  "version": "1.0.0",
+  "description": "Bot WhatsApp intelligent avec IA Mistral - Réponses automatiques contextuelles et adaptation au style de communication",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ferdinand255/whatAutosys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ferdinand255/whatAutosys/issues"
+  },
+  "homepage": "https://github.com/ferdinand255/whatAutosys#readme",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "start-ai": "node start-secure.js",
+    "start-ai-demo": "node start-ai-robust.js",
+    "start-debug": "node debug-bot.js",
+    "start-ai-old": "node ai-bot-runner.js",
+    "test": "node test.js",
+    "test-ai": "node test-ai.js",
+    "test-mistral": "node test-mistral-simple.js",
+    "test-mistral-full": "node start-ai-robust.js --test-api",
+    "test-filtering": "node test-new-messages.js",
+    "test-history": "node test-history.js",
+    "test-style": "node test-style-adaptation.js",
+    "test-groups": "node test-groups.js"
+  },
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "ai",
+    "mistral",
+    "automation",
+    "chatbot",
+    "artificial-intelligence",
+    "whatsapp-web",
+    "nodejs",
+    "conversation",
+    "messaging"
+  ],
+  "author": {
+    "name": "Ferdinand",
+    "email": "ferdinand255@example.com",
+    "url": "https://github.com/ferdinand255"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "fs": "^0.0.1-security",
+    "@mistralai/mistralai": "^0.4.0",
+    "axios": "^1.6.0"
+  }
+}
